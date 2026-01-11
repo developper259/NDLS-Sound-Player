@@ -1,0 +1,16 @@
+
+# Node
+/node_modules
+
+# Prisma
+/.prisma/
+
+# Deployment
+.next/
+out/
+dist/
+
+# Ignore the yarn lock file
+yarn.lock
+
+.env
